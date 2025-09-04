@@ -40,3 +40,12 @@ button:hover {
   font-weight: bold;
   color: #4a90e2;
 }
+
+#wallpostList {
+  background: #eaf4ff;
+  border-radius: 6px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+  color: #357abd;
+}
+}
